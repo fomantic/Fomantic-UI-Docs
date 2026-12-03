@@ -1,0 +1,31 @@
+---
+layout     : 'blank'
+standalone : true
+---
+<div class="ui basic segment">
+  <div class="ui overlay collapsible menu">
+    <div class="header item">
+      <img src="/images/logo.png">
+    </div>
+    <div class="menu">
+      <a class="active item">Features</a>
+      <a class="item">Testimonials</a>
+      <a class="item">Sign-in</a>
+    </div>
+    <a class="toggle item">
+      <i class="bars icon"></i>
+    </a>
+  </div>
+  <img class="ui wireframe image" src="/images/wireframe/paragraph.png" style="margin: 1em 0;">
+  <img class="ui wireframe image" src="/images/wireframe/paragraph.png" style="margin: 1em 0;">
+</div>
+<script>
+  $('.ui.collapsible.menu .toggle.item')
+    .on('click', function() {
+      $(this)
+        .closest('.ui.collapsible.menu')
+        .toggleClass('active')
+      ;
+    })
+  ;
+</script>
