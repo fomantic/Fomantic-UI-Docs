@@ -812,6 +812,60 @@ themes      : ['Default', 'Chubby', 'GitHub', 'Material']
     </div>
   </div>
 
+  <div class="mobile example" data-since="2.10.0" data-class="toggle, overlay">
+    <h4 class="ui header">Collapsible</h4>
+    <p>A menu can collapse its items behind a toggle item at mobile resolutions. The toggle item must be a direct child of the menu or of its container.</p>
+    <div class="ui ignored info message">These examples use an <code>iframe</code> to show the menu at a mobile width.</div>
+    <div class="ui ignored warning message">
+      <p>The toggle item does not open the menu by itself. Toggle the <code>active</code> class with Javascript, for example:</p>
+      <div class="code" data-type="javascript">
+      $('.ui.collapsible.menu .toggle.item')
+        .on('click', function() {
+          $(this)
+            .closest('.ui.collapsible.menu')
+            .toggleClass('active')
+          ;
+        })
+      ;
+      </div>
+    </div>
+    <iframe title="collapsible menu" src="/iframe/collapsible-menu.html"></iframe>
+    <div class="existing code">
+      <div class="ui collapsible menu">
+        <div class="header item">
+          <img src="/images/logo.png">
+        </div>
+        <a class="active item">Features</a>
+        <a class="item">Testimonials</a>
+        <div class="right menu">
+          <a class="item">Sign-in</a>
+        </div>
+        <a class="toggle item">
+          <i class="bars icon"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="another mobile example">
+    <p>An overlay collapsible menu shows its items on top of the page content. Put all the items in a single menu, because several menus would overlap.</p>
+    <iframe title="overlay collapsible menu" src="/iframe/overlay-collapsible-menu.html"></iframe>
+    <div class="existing code">
+      <div class="ui overlay collapsible menu">
+        <div class="header item">
+          <img src="/images/logo.png">
+        </div>
+        <div class="menu">
+          <a class="active item">Features</a>
+          <a class="item">Testimonials</a>
+          <a class="item">Sign-in</a>
+        </div>
+        <a class="toggle item">
+          <i class="bars icon"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
   <div class="example">
     <h4 class="ui header">Inverted</h4>
     <p>A menu may have its colors inverted to show greater contrast</p>
